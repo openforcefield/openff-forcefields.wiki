@@ -38,7 +38,9 @@ A blog post summarizing the benchmarking of this FF will be published in the nea
 * The badge needs to be added to a new row in the "filename -> DOI" table in the README
 * The "Versions" text at the bottom of the README should be update with the doi.org link for the version release.
 
-### 5: Trigger build of the new release on Omnia
+### 5: Copy the latest version of the version/DOI table to https://github.com/openmm/openmmforcefields/issues/115, overwriting the original post
+
+### 6: Trigger build of the new release on Omnia
 
 * Create branch or fork of omnia-md/conda-recipes with changes to openforcefields in meta.yaml:
   * version set to match git release
@@ -54,11 +56,11 @@ A blog post summarizing the benchmarking of this FF will be published in the nea
   * If we have `upload: beta`, we would install with `conda install -c omnia/label/beta openforcefields`
 * Test omnia package
 
-### 6: If this is a major release, update FFs in Open Force Field toolkit examples
+### 7: If this is a major release, update FFs in Open Force Field toolkit examples
 
-### 7: If this is a major release, rebuild most recent OFFTK single-file installer with new version of openforcefields
+### 8: If this is a major release, rebuild most recent OFFTK single-file installer with new version of openforcefields
 
-### 8: Announce the release!
+### 9: Announce the release!
 * Announce in the Open Force Field Slack's #general (Do a @channel blast if it's a major release)
 * Announce on twitter if it's a major release
 * Announce on Open Force Field mailchimp list (@davidlmobley can provide access)
