@@ -6,7 +6,7 @@ This is something like a pre-flight checklist to make sure we don't make unneces
 ### 1: Prepare changes in a PR
 * Open a new branch or fork on this repo. 
 * Add the new force field file to the branch. 
-* Add monoatomic ion charges to the FF:
+* Add monoatomic ion charges to the FF, just before the `ToolkitAM1BCC` tag:
 ```
     <LibraryCharges version="0.3">
         <LibraryCharge name="Li+" smirks="[#3+1:1]" charge1="1.0*elementary_charge"/>
