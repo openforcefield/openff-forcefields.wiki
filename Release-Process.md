@@ -50,7 +50,6 @@ A blog post summarizing the benchmarking of this FF will be published in the nea
 ### 4: Edit the README page to add the most recent Zenodo badge by copying the version-specific badge from [here](https://doi.org/10.5281/zenodo.3473553). Information needs to be added in two places:
 
 * The badge needs to be added to a new row in the "filename -> DOI" table in the README
-* The "Versions" text at the bottom of the README should be update with the doi.org link for the version release.
 
 ### 5: Copy the latest version of the version/DOI table to https://github.com/openmm/openmmforcefields/issues/115, overwriting the original post
 
