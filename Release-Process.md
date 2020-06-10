@@ -77,3 +77,4 @@ A blog post summarizing the benchmarking of this FF will be published in the nea
 * Announce in the Open Force Field Slack's #general (Do a @channel blast if it's a major release)
 * Announce on twitter if it's a major release
 * Announce on Open Force Field mailchimp list (@davidlmobley can provide access)
+* Update the [website repo](https://github.com/openforcefield/openforcefield.org) if it's a major release
