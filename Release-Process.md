@@ -6,6 +6,7 @@ This is something like a pre-flight checklist to make sure we don't make unneces
 ### 1: Prepare changes in a PR
 * Open a new branch or fork on this repo. 
 * Add the new force field file to the branch. 
+* Ensure the Electrostatics `scale14` value is `0.8333333333` (10 sig figs). Change it by hand if more 3's need to be added. 
 * Add monoatomic ion charges to the FF, just before the `ToolkitAM1BCC` tag:
 ```
     <LibraryCharges version="0.3">
