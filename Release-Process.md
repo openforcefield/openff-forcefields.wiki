@@ -22,7 +22,7 @@ This is something like a pre-flight checklist to make sure we don't make unneces
     </LibraryCharges>
 ```
 * Draft a "version" description at the bottom of the README file in a branch or fork. _A zenodo DOI link is not necessary at this stage_
-* Prepare a link to the fitting tarball, which is often associated with a release like [this](https://github.com/openforcefield/openforcefield-forcebalance/releases/tag/v1.0.0-RC2). This collection of assets should include:
+* Prepare the fitting tarball (or other record of the files and/or code that produced the new parameters), which is often associated with a release like [this](https://github.com/openforcefield/openforcefield-forcebalance/releases/tag/v1.0.0-RC2). This collection of assets should include:
     * a static copy of the data (QM and phys prop) used for the fit
     * a static copy of the scripts used for the fit
     * A file containing the environment used for the fit (like the output of `conda env export`)
