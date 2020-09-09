@@ -52,7 +52,9 @@ A blog post summarizing the benchmarking of this FF will be published in the nea
 
 * The badge needs to be added to a new row in the "filename -> DOI" table in the README
 
-### 5: Copy the latest version of the version/DOI table to https://github.com/openmm/openmmforcefields/issues/115, overwriting the original post
+### ~5: Copy the latest version of the version/DOI table to https://github.com/openmm/openmmforcefields/issues/115, overwriting the original post~
+
+This is no longer necessary since openmmforcefields can inspect to see all available force fields.
 
 ### 6: Trigger build of the new release on Omnia
 
