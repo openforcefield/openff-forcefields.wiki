@@ -33,7 +33,7 @@ This is something like a pre-flight checklist to make sure we don't make unneces
 * Check that regular and `unconstrained` forcefields have constraints applied and absent, respectively
 * Ensure that new FFs are loadable in newest stable release of OFF toolkit
 * Ensure that there are no cosmetic attributes
-* Visually inspect for whitespace irrgularities etc
+* Visually inspect for whitespace irregularities, etc.
 * Ensure that comments, dates, and authors are up to date
 
 ### 3: Cut an official release, following this template:
