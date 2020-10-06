@@ -6,6 +6,12 @@ This is something like a pre-flight checklist to make sure we don't make unneces
 ### 1: Prepare changes in a PR
 * Open a new branch or fork on this repo. 
 * Add the new force field file to the branch. 
+* Check that regular and `unconstrained` forcefields have constraints applied and absent, respectively
+* Ensure that there are no cosmetic attributes
+* Visually inspect for whitespace irregularities, etc. (Importantly: Tabs should be turned into 4 spaces)
+* Ensure that comments, dates, and authors are up to date
+* Ensure that `Bonds` `version="0.4"`, `fractional_bondorder_method="AM1-Wiberg"` and `fractional_bondorder_interpolation="linear"`
+* Ensure that `ProperTorsions` `version="0.4"`, `fractional_bondorder_method="AM1-Wiberg"` and `fractional_bondorder_interpolation="linear"`
 * Ensure the Electrostatics `scale14` value is `0.8333333333` (10 sig figs). Change it by hand if more 3's need to be added. 
 * Add monoatomic ion charges to the FF, just before the `ToolkitAM1BCC` tag:
 ```
@@ -21,6 +27,7 @@ This is something like a pre-flight checklist to make sure we don't make unneces
         <LibraryCharge name="I-" smirks="[#53X0-1:1]" charge1="-1.0*elementary_charge"/>
     </LibraryCharges>
 ```
+* Ensure that new FFs are loadable in newest stable release of OFF toolkit
 * Draft a "version" description at the bottom of the README file in a branch or fork. _A zenodo DOI link is not necessary at this stage_
 * Prepare the fitting tarball (or other record of the files and/or code that produced the new parameters), which is often associated with a release like [this](https://github.com/openforcefield/openforcefield-forcebalance/releases/tag/v1.0.0-RC2). This collection of assets should include:
     * a static copy of the data (QM and phys prop) used for the fit
@@ -30,11 +37,7 @@ This is something like a pre-flight checklist to make sure we don't make unneces
 * Open a PR to master, for example [this](https://github.com/openforcefield/openforcefields/pull/6)
 ### 2: Get PR approved by at least one repo maintainer
 
-* Check that regular and `unconstrained` forcefields have constraints applied and absent, respectively
-* Ensure that new FFs are loadable in newest stable release of OFF toolkit
-* Ensure that there are no cosmetic attributes
-* Visually inspect for whitespace irregularities, etc.
-* Ensure that comments, dates, and authors are up to date
+#### Reviewer: Confirm that all criteria in step 1 are met and that steps have been done correctly. This may take upwards of an hour.
 
 ### 3: Cut an official release, following this template:
 
