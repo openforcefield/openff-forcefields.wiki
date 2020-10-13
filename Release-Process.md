@@ -35,7 +35,18 @@ This is something like a pre-flight checklist to make sure we don't make unneces
     * A file containing the environment used for the fit (like the output of `conda env export`)
     * Generally, anything else required to re-run the exact fit that was performed
 * Open a PR to master, for example [this](https://github.com/openforcefield/openforcefields/pull/6)
-### 2: Get PR approved by at least one repo maintainer
+### 2: Get PR approved by at least one repo maintainer and check GitHub Actions runs
+
+There are two sets of GitHub Actions scripts that should run automatically on the PR. Both must pass (✅ ) to merge the PR.
+* CI: These tests basic behavior of the `openforcefields` package, i.e. that the OFFXML files can be loaded as expected. These **do not** include rigorous testing of the accuracy of the force field.
+  * If the checks named `CI: / Test on ...#  have a green check mark, there is no need to look further.
+* Canary tests: These test some **very** basic physics, ensuring only that some simulations do not immediately crash, but no rigorous or broad tests for correctness. These tests should run automatically if new `*.offxml` files are found in the feature branch and should only take a few minutes. To verify these tests run and pass,
+  * Click "Details" on any canary status check and look for sections named "Run x canary tests"
+  * Ensure that some tests are run by looking for print statements like `Running HMR with force field openff-x.y.z and molecule with SMILES <SMILES>` and verifying that there are no errors.
+  * Manually inspect these logs **even if the status checks report a passing status**.  Do this for the log file of at least one run on each operating system (Linux and macOS). 
+
+
+Any test failures in either above checks are blocking. This include status checks reported as failures (:x:) or canary tests being skipped (possibly reporting an erroneous ✅ )
 
 #### Reviewer: Confirm that all criteria in step 1 are met and that steps have been done correctly. This may take upwards of an hour.
 
