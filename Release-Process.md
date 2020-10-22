@@ -54,12 +54,12 @@ Any test failures in either above checks are blocking. This include status check
 
 #### Tag = `X.Y.Z` @ master
 
-#### Title = `Version 1.0.0 "Parsley"`
+#### Title = `Version 1.3.0 "Parsley" Update`
 
 ```
-The new force field files in this release are adapted from `result.offxml` in `release_1.0.0_RC2.tar.gz` from the Assets of [`OpenFF "parsley" 1.0.0-RC2: Fitting Valence with QM Data`](https://github.com/openforcefield/release-1-fitting/releases/tag/v1.0.0-RC2)
+The new force field files in this release are adapted from `result.offxml` in `release_1.3.0.tar.gz` from the Assets of [`Version 1.3.0 "Parsley"`](https://github.com/openforcefield/openforcefield-forcebalance/releases/tag/v1.3.0),
 
-A blog post summarizing the benchmarking of this FF will be published in the near future at https://openforcefield.org/news/ 
+This minor release contains a fix of amide-related issues; (1) a poor performance of v1.2 in reproducing amide torsional energy profiles and (2) absence of appropriate torsion parameters for dialkyl amides.
 
 ```
 ### 4: Edit the README page to add the most recent Zenodo badge by copying the version-specific badge from [here](https://doi.org/10.5281/zenodo.3473553). Information needs to be added in two places:
