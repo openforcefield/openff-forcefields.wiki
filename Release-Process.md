@@ -88,8 +88,10 @@ This is no longer necessary since openmmforcefields can inspect to see all avail
 
 ### 8: If this is a major release, rebuild most recent OFFTK single-file installer with new version of openforcefields
 
-### 9: Announce the release!
-* Announce in the Open Force Field Slack's #general (Do a @channel blast if it's a major release)
+### 9: Update the website
+* Update the [website](https://github.com/openforcefield/openforcefield.org).
+
+### 10: Announce the release!
+* Announce in the Open Force Field Slack's #general channel (Do a @channel blast if it's a major release)
 * Announce on twitter if it's a major release
 * Announce on Open Force Field mailchimp list (@davidlmobley can provide access)
-* Update the [website repo](https://github.com/openforcefield/openforcefield.org) if it's a major release
