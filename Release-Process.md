@@ -60,9 +60,9 @@ Any test failures in either above checks are blocking. This include status check
 The new force field files in this release are adapted from `result.offxml` in `release_1.3.0.tar.gz` from the Assets of [`Version 1.3.0 "Parsley"`](https://github.com/openforcefield/openforcefield-forcebalance/releases/tag/v1.3.0). See that release page for more details.
 
 ```
-### 4: Edit the README page to add the most recent Zenodo badge by copying the version-specific badge from [here](https://doi.org/10.5281/zenodo.3473553). Information needs to be added in two places:
+### 4: Edit the README page to add the most recent Zenodo badge by copying the version-specific badge from [here](https://doi.org/10.5281/zenodo.3473553):
 
-* The badge needs to be added to a new row in the "filename -> DOI" table in the README
+* The badge needs to be added to the appropriate row(s) in the "filename -> DOI" table in the README
 
 ### ~5: Copy the latest version of the version/DOI table to https://github.com/openmm/openmmforcefields/issues/115, overwriting the original post~
 
