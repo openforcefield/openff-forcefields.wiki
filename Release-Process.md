@@ -68,21 +68,16 @@ The new force field files in this release are adapted from `result.offxml` in `r
 
 This is no longer necessary since openmmforcefields can inspect to see all available force fields.
 
-### 6: Trigger build of the new release on Omnia
+### 6: Trigger build of the new release on conda-forge
 
-* Create branch or fork of omnia-md/conda-recipes with changes to openforcefields in meta.yaml:
+* Create a fork of https://github.com/conda-forge/openff-forcefields-feedstock with the following changes to `recipe/meta.yaml`:
   * version set to match git release
-  * tag set to match git release
-  * build set to 0
-  * any updated dependencies reflected under requirements:
-  * If we want to push to special beta label: use `extra.upload`
-* Open PR to merge branch or fork into omnia-md `master`
-  * PR should be called, eg `[smirnoff99Frosst] 1.0.10`
-  * No PR body text is needed
-  * PR is then reviewed and merged by omnia maintainers
-  * Package is pushed to beta label if `upload: beta` is set in `extras:`
-  * If we have `upload: beta`, we would install with `conda install -c omnia/label/beta openforcefields`
-* Test omnia package
+  * hash set to the output of `curl -sL https://github.com/openforcefield/openff-forcefields/archive/X.Y.Z.tar.gz | openssl sha256` (fill in the version)
+* Open PR to merge your fork into conda-forge/openff-forcefields-feedstock:master
+  * PR name should have new version string in it, eg `Update for 1.3.1 release`
+  * Follow all checkbox instructions in conda forge's PR template, deleting those which don't apply.
+  * No PR body text other than the default checklist are needed. 
+* Get a maintainer to review+approve, then merge!
 
 ### 7: If this is a major release, update FFs in Open Force Field toolkit examples
 
