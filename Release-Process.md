@@ -82,6 +82,16 @@ This is no longer necessary since openmmforcefields can inspect to see all avail
   * No PR body text other than the default checklist are needed. 
 * Get a maintainer to review+approve, then merge!
 
+### 6.5 (Only if needed/requested) Make legacy `openforcefields` package
+
+* Clone https://github.com/omnia-md/conda-recipes
+* in `offline-builds/openforcefields/meta.yaml`, edit the versions to reflect the recent release
+* Make/activate an environment with the `conda-build` and `anaconda` packages installed
+* Run `. build_local.sh`
+* Watch the output for the file path of the final conda package, then run (for example) `anaconda upload -u omnia  /Users/jeffreywagner/miniconda3/envs/off-tk-dev/conda-bld/noarch/openforcefields-2.0.0rc.2-py_0.tar.bz2`
+
+
+
 ### 7: If this is a major release, update FFs in Open Force Field toolkit examples
 
 ### 8: If this is a major release, rebuild most recent OFFTK single-file installer with new version of openforcefields
