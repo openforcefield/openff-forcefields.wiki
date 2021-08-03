@@ -85,11 +85,12 @@ This is no longer necessary since openmmforcefields can inspect to see all avail
 ### 6.5 (Only if needed/requested) Make legacy `openforcefields` package
 
 * Clone https://github.com/omnia-md/conda-recipes
+* `git checkout -b openforcefields-X.Y.Z`
 * in `offline-builds/openforcefields/meta.yaml`, edit the versions to reflect the recent release
 * Make/activate an environment with the `conda-build` and `anaconda` packages installed
 * Run `. build_local.sh`
 * Watch the output for the file path of the final conda package, then run (for example) `anaconda upload -u omnia  /Users/jeffreywagner/miniconda3/envs/off-tk-dev/conda-bld/noarch/openforcefields-2.0.0rc.2-py_0.tar.bz2`
-
+* `git add meta.yaml`, `git commit...`, `git push...`, and open a PR like https://github.com/omnia-md/conda-recipes/pull/1082 to record the package creation.
 
 
 ### 7: If this is a major release, update FFs in Open Force Field toolkit examples
