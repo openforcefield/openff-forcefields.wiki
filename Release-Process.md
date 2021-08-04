@@ -76,6 +76,11 @@ This is no longer necessary since openmmforcefields can inspect to see all avail
   * version set to match git release
   * hash set to the output of `curl -sL https://github.com/openforcefield/openff-forcefields/archive/X.Y.Z.tar.gz | openssl sha256` (fill in the version)
   * IF THE NEW VERSION HAS A `-` CHARACTER IN THE TAG, then the conda-forge `version` field needs to EXCLUDE that `-` character, and it should use a string-replace to add it (for example [here](https://github.com/conda-forge/openff-forcefields-feedstock/pull/4/files#diff-f3725a55bf339595bf865fec73bda8ac99f283b0810c205442021f29c06eea9aR9)) 
+* Make the following changes to `recipe/conda_build_config.yaml`
+  * Select the correct label according to [CFEP-05](https://github.com/conda-forge/cfep/blob/master/cfep-05.md)
+    * `alpha` or `pre-alpha` gets the `openff_forcefields_dev` label
+    * `rc` or `beta` gets `openff_forcefields_rc`
+    * anything more mature gets `main`
 * Open PR to merge your fork into conda-forge/openff-forcefields-feedstock:master
   * PR name should have new version string in it, eg `Update for 1.3.1 release`
   * Follow all checkbox instructions in conda forge's PR template, deleting those which don't apply.
