@@ -72,7 +72,16 @@ This is no longer necessary since openmmforcefields can inspect to see all avail
 
 ### 6: Trigger build of the new release on conda-forge
 
-* Create a fork of https://github.com/conda-forge/openff-forcefields-feedstock with the following changes to `recipe/meta.yaml`:
+
+* If you DO have an old personal fork of https://github.com/conda-forge/openff-forcefields-feedstock, then update it with the most recent changes by running (replacing `j-wags` with your GH username)
+
+```
+git pull --set-upstream git@github.com:conda-forge/openff-forcefields-feedstock.git
+git push --set-upstream git@github.com:j-wags/openff-forcefields-feedstock.git
+```
+
+* If you DO NOT have an existing personal fork of the feedstock, create one of https://github.com/conda-forge/openff-forcefields-feedstock
+* In your fork, make the following changes to `recipe/meta.yaml`:
   * version set to match git release
   * hash set to the output of `curl -sL https://github.com/openforcefield/openff-forcefields/archive/X.Y.Z.tar.gz | openssl sha256` (fill in the version)
   * IF THE NEW VERSION HAS A `-` CHARACTER IN THE TAG, then the conda-forge `version` field needs to EXCLUDE that `-` character, and it should use a string-replace to add it (for example [here](https://github.com/conda-forge/openff-forcefields-feedstock/pull/4/files#diff-f3725a55bf339595bf865fec73bda8ac99f283b0810c205442021f29c06eea9aR9)) 
