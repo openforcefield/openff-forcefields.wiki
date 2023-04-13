@@ -63,7 +63,7 @@ This force field is applicable to druglike molecules consisting of the elements 
 
 ```
 
-ALWAYS check "this is the latest release", and NEVER check "this is a pre-release" (even for RCs)
+ALWAYS check "this is the latest release", and NEVER check "this is a pre-release" (even for RCs... I made this choice arbitrarily but we should prioritize consistency unless there's a clear reason to do otherwise)
 
 ### 4: Edit the README page to add the most recent Zenodo badge by copying the version-specific badge from [here](https://doi.org/10.5281/zenodo.3473553):
 
