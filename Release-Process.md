@@ -6,6 +6,7 @@ This is something like a pre-flight checklist to make sure we don't make unneces
 ### 1: Prepare changes in a PR
 * Open a new branch or fork on this repo. 
 * Add the new force field file to the branch. 
+* Update the authors in the `.zenodo.json` file - Details and validation info can be found [here](https://developers.zenodo.org/#add-metadata-to-your-github-repository-release)
 * Check that regular and `unconstrained` forcefields have constraints applied and absent, respectively
 * Ensure that there are no cosmetic attributes
 * Visually inspect for whitespace irregularities, etc. (Importantly: Tabs should be turned into 4 spaces)
@@ -35,6 +36,7 @@ This is something like a pre-flight checklist to make sure we don't make unneces
     * A file containing the environment used for the fit (like the output of `conda env export`)
     * Generally, anything else required to re-run the exact fit that was performed
 * Open a PR to master, for example [this](https://github.com/openforcefield/openforcefields/pull/6)
+
 ### 2: Get PR approved by at least one repo maintainer and check GitHub Actions runs
 
 There are two sets of GitHub Actions scripts that should run automatically on the PR. Both must pass (✅ ) to merge the PR.
@@ -69,11 +71,7 @@ ALWAYS check "this is the latest release", and NEVER check "this is a pre-releas
 
 * The badge needs to be added to the appropriate row(s) in the "filename -> DOI" table in the README
 
-### ~5: Copy the latest version of the version/DOI table to https://github.com/openmm/openmmforcefields/issues/115, overwriting the original post~
-
-This is no longer necessary since openmmforcefields can inspect to see all available force fields.
-
-### 6: Trigger build of the new release on conda-forge
+### 5: Trigger build of the new release on conda-forge
 
 
 * If you DO have an old personal fork of https://github.com/conda-forge/openff-forcefields-feedstock, then update it with the most recent changes by running (replacing `j-wags` with your GH username)
@@ -88,36 +86,24 @@ git push --set-upstream git@github.com:j-wags/openff-forcefields-feedstock.git
   * version set to match git release
   * hash set to the output of `curl -sL https://github.com/openforcefield/openff-forcefields/archive/X.Y.Z.tar.gz | openssl sha256` (fill in the version)
   * IF THE NEW VERSION HAS A `-` CHARACTER IN THE TAG, then the conda-forge `version` field needs to EXCLUDE that `-` character, and it should use a string-replace to add it (for example [here](https://github.com/conda-forge/openff-forcefields-feedstock/pull/4/files#diff-f3725a55bf339595bf865fec73bda8ac99f283b0810c205442021f29c06eea9aR9)) 
-* Make the following changes to `recipe/conda_build_config.yaml`
-  * Select the correct label according to [CFEP-05](https://github.com/conda-forge/cfep/blob/master/cfep-05.md)
-    * `alpha` or `pre-alpha` gets the `openff_forcefields_dev` label
-    * `rc` or `beta` gets `openff_forcefields_rc`
-    * anything more mature gets `main`
+* ~Make the following changes to `recipe/conda_build_config.yaml`~
+  * ~Select the correct label according to [CFEP-05](https://github.com/conda-forge/cfep/blob/master/cfep-05.md)~
+    * ~`alpha` or `pre-alpha` gets the `openff_forcefields_dev` label~
+    * ~`rc` or `beta` gets `openff_forcefields_rc`~
+    * ~anything more mature gets `main`~
+* None of the above bullet makes any sense now that we're on calver - Folks will just need to be careful if they have automatic-latest-FF-finding logic. 
 * Open PR to merge your fork into conda-forge/openff-forcefields-feedstock:master
   * PR name should have new version string in it, eg `Update for 1.3.1 release`
   * Follow all checkbox instructions in conda forge's PR template, deleting those which don't apply.
   * No PR body text other than the default checklist are needed. 
 * Get a maintainer to review+approve, then merge!
 
-### 6.5 (Only if needed/requested) Make legacy `openforcefields` package
+### 6: If this is a major release, update FFs in Open Force Field toolkit examples
 
-* Clone https://github.com/omnia-md/conda-recipes
-* `git checkout -b openforcefields-X.Y.Z`
-* in `offline-builds/openforcefields/meta.yaml`, edit the versions to reflect the recent release
-* Make/activate an environment with the `conda-build` and `anaconda` packages installed
-* Run `. build_local.sh`
-* Watch the output for the file path of the final conda package, then run (for example) `anaconda upload -u omnia  /Users/jeffreywagner/miniconda3/envs/off-tk-dev/conda-bld/noarch/openforcefields-2.0.0rc.2-py_0.tar.bz2`
-* `git add meta.yaml`, `git commit...`, `git push...`, and open a PR like https://github.com/omnia-md/conda-recipes/pull/1082 to record the package creation.
-
-
-### 7: If this is a major release, update FFs in Open Force Field toolkit examples
-
-### 8: If this is a major release, rebuild most recent OFFTK single-file installer with new version of openforcefields
-
-### 9: Update the website
+### 7: If this is a major release, update the website
 * Update the [website](https://github.com/openforcefield/openforcefield.org).
 
-### 10: Announce the release!
+### 8: If this is a major release, announce the release!
 * Announce in the Open Force Field Slack's #general channel (Do a @channel blast if it's a major release)
 * Announce on twitter if it's a major release
 * Announce on Open Force Field mailchimp list (@davidlmobley can provide access)
