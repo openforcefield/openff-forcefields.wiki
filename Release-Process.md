@@ -54,7 +54,7 @@ Any test failures in either above checks are blocking. This include status check
 
 #### Tag = `2023.04.1` @ master
 
-#### Title = `Sage 2.1.0 release candidate 1`
+#### Title = `Sage 2.1.0 Release Candidate 1`
 
 ```
 The new force field files in this release are adapted from `fb-fit/result/optimize/force-field.offxml` in `release_2.1.0-rc.1.tar.gz` from the Assets of this release. 
