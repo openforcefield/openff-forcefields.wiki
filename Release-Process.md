@@ -62,6 +62,9 @@ The new force field files in this release are adapted from `fb-fit/result/optimi
 This force field is applicable to druglike molecules consisting of the elements C, H, O, N, P, S, F, Cl, Br, and I, and the monoatomic ions Li+, Na+, K+, Rb+, F-, Cl-, Br-, and I-. The parameters have been co-optimized to TIP3P water, therefore this contains parameters for TIP3P, including bond length constraints. 
 
 ```
+
+ALWAYS check "this is the latest release", and NEVER check "this is a pre-release" (even for RCs)
+
 ### 4: Edit the README page to add the most recent Zenodo badge by copying the version-specific badge from [here](https://doi.org/10.5281/zenodo.3473553):
 
 * The badge needs to be added to the appropriate row(s) in the "filename -> DOI" table in the README
