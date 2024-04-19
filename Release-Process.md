@@ -6,11 +6,12 @@ This is something like a pre-flight checklist to make sure we don't make unneces
 ### 1: Prepare changes in a PR
 * Open a new branch or fork on this repo. 
 * Add the new force field file to the branch. 
+* Update the date in the FF files
 * Update the authors in the `.zenodo.json` file - Details and validation info can be found [here](https://developers.zenodo.org/#add-metadata-to-your-github-repository-release)
 * Check that regular and `unconstrained` forcefields have constraints applied and absent, respectively
 * Ensure that there are no cosmetic attributes
 * Visually inspect for whitespace irregularities, etc. (Importantly: Tabs should be turned into 4 spaces)
-* Ensure that comments, dates, and authors are up to date
+* Ensure that comments and authors are up to date
 * Ensure that `Bonds` `version="0.4"`, `fractional_bondorder_method="AM1-Wiberg"` and `fractional_bondorder_interpolation="linear"`
 * Ensure that `ProperTorsions` `version="0.4"`, `fractional_bondorder_method="AM1-Wiberg"` and `fractional_bondorder_interpolation="linear"`
 * Ensure the Electrostatics `scale14` value is `0.8333333333` (10 sig figs). Change it by hand if more 3's need to be added. 
@@ -100,10 +101,10 @@ git push --set-upstream git@github.com:j-wags/openff-forcefields-feedstock.git
 
 ### 6: If this is a major release, update FFs in Open Force Field toolkit examples
 
-### 7: If this is a major release, update the website
+### 7: If this is a major or minor release, update the website
 * Update the [website](https://github.com/openforcefield/openforcefield.org).
 
-### 8: If this is a major release, announce the release!
+### 8: If this is a major or minor release, announce the release!
 * Announce in the Open Force Field Slack's #general channel (Do a @channel blast if it's a major release)
 * Announce on twitter if it's a major release
 * Announce on Open Force Field mailchimp list (@davidlmobley can provide access)
