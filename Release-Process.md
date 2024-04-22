@@ -107,4 +107,3 @@ git push --set-upstream git@github.com:j-wags/openff-forcefields-feedstock.git
 ### 8: If this is a major or minor release, announce the release!
 * Announce in the Open Force Field Slack's #general channel (Do a @channel blast if it's a major release)
 * Announce on twitter if it's a major release
-* Announce on Open Force Field mailchimp list (@davidlmobley can provide access)
